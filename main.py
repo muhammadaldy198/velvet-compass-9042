@@ -2,9 +2,8 @@
 import os
 
 LINE = (
-    "Can't come in: I faked one cough on Zoom, coughed for real "
-    "40 times, and my manager Priya has scheduled my funeral "
-    "for Thursday."
+    "Can't come in: my cough set off my watch's crash detection "
+    "twice, so it alerted my emergency contact: my mother."
 )
 
 
