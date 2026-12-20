@@ -9,7 +9,7 @@ A one-line excuse for calling in sick, written to /output/entry.txt by a small d
 ## Run it
 
 ```sh
-python3 main.py
+python3 -P -s main.py
 ```
 
 ---
